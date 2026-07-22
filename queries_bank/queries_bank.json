@@ -5,7 +5,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B007QW6NQ0",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B007QW6NQ0';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B007QW6NQ0';",
     "vector_query_text": "asin:B007QW6NQ0",
     "ground_truth_asins": [
       "B007QW6NQ0"
@@ -19,7 +19,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B093LSW6GT",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B093LSW6GT';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B093LSW6GT';",
     "vector_query_text": "asin:B093LSW6GT",
     "ground_truth_asins": [
       "B093LSW6GT"
@@ -33,7 +33,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B09SFQPXMB",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B09SFQPXMB';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B09SFQPXMB';",
     "vector_query_text": "asin:B09SFQPXMB",
     "ground_truth_asins": [
       "B09SFQPXMB"
@@ -47,7 +47,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B00MFD3KZC",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B00MFD3KZC';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B00MFD3KZC';",
     "vector_query_text": "asin:B00MFD3KZC",
     "ground_truth_asins": [
       "B00MFD3KZC"
@@ -61,7 +61,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B004J58WI4",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B004J58WI4';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B004J58WI4';",
     "vector_query_text": "asin:B004J58WI4",
     "ground_truth_asins": [
       "B004J58WI4"
@@ -75,7 +75,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B079GSGX9N",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B079GSGX9N';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B079GSGX9N';",
     "vector_query_text": "asin:B079GSGX9N",
     "ground_truth_asins": [
       "B079GSGX9N"
@@ -89,7 +89,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B09WN2MVVP",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B09WN2MVVP';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B09WN2MVVP';",
     "vector_query_text": "asin:B09WN2MVVP",
     "ground_truth_asins": [
       "B09WN2MVVP"
@@ -103,7 +103,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B00V0EY556",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B00V0EY556';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B00V0EY556';",
     "vector_query_text": "asin:B00V0EY556",
     "ground_truth_asins": [
       "B00V0EY556"
@@ -117,7 +117,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B09D968LVX",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B09D968LVX';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B09D968LVX';",
     "vector_query_text": "asin:B09D968LVX",
     "ground_truth_asins": [
       "B09D968LVX"
@@ -131,7 +131,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B00H4H84XC",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B00H4H84XC';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B00H4H84XC';",
     "vector_query_text": "asin:B00H4H84XC",
     "ground_truth_asins": [
       "B00H4H84XC"
@@ -187,7 +187,7 @@
     "complexity": "moderate",
     "query_type": "key_lookup_computed_field",
     "description": "Retrieve asin = B00S54UH1A plus computed discount amount (initial_price - final_price)",
-    "sql_relational": "SELECT asin, initial_price, final_price, (initial_price-final_price) AS discount_amt FROM amzprod WHERE asin = 'B00S54UH1A';",
+    "sql_relational": "SELECT asin, (initial_price-final_price) AS discount_amt FROM amzprod WHERE asin = 'B00S54UH1A';",
     "vector_query_text": "asin:B00S54UH1A",
     "ground_truth_asins": [
       "B00S54UH1A"
@@ -201,7 +201,7 @@
     "complexity": "moderate",
     "query_type": "key_lookup_computed_field",
     "description": "Retrieve asin = B09B3LFDXJ plus computed discount amount (initial_price - final_price)",
-    "sql_relational": "SELECT asin, initial_price, final_price, (initial_price-final_price) AS discount_amt FROM amzprod WHERE asin = 'B09B3LFDXJ';",
+    "sql_relational": "SELECT asin, (initial_price-final_price) AS discount_amt FROM amzprod WHERE asin = 'B09B3LFDXJ';",
     "vector_query_text": "asin:B09B3LFDXJ",
     "ground_truth_asins": [
       "B09B3LFDXJ"
@@ -215,7 +215,7 @@
     "complexity": "complex",
     "query_type": "key_lookup_with_join_predicate",
     "description": "Retrieve asin = B073C9VDJR AND currency = 'USD' (redundant predicate stress test)",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B073C9VDJR' AND currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B073C9VDJR' AND currency = 'USD';",
     "vector_query_text": "asin:B073C9VDJR",
     "ground_truth_asins": [
       "B073C9VDJR"
@@ -229,7 +229,7 @@
     "complexity": "complex",
     "query_type": "key_lookup_with_join_predicate",
     "description": "Retrieve asin = B0CKV4ZJ2Z AND currency = 'USD' (redundant predicate stress test)",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B0CKV4ZJ2Z' AND currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B0CKV4ZJ2Z' AND currency = 'USD';",
     "vector_query_text": "asin:B0CKV4ZJ2Z",
     "ground_truth_asins": [
       "B0CKV4ZJ2Z"
@@ -243,7 +243,7 @@
     "complexity": "complex",
     "query_type": "key_lookup_with_join_predicate",
     "description": "Retrieve asin = B0BVYTPSHN AND currency = 'USD' (redundant predicate stress test)",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B0BVYTPSHN' AND currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B0BVYTPSHN' AND currency = 'USD';",
     "vector_query_text": "asin:B0BVYTPSHN",
     "ground_truth_asins": [
       "B0BVYTPSHN"
@@ -257,7 +257,7 @@
     "complexity": "complex",
     "query_type": "key_lookup_with_join_predicate",
     "description": "Retrieve asin = B0BCH2FH5H AND currency = 'USD' (redundant predicate stress test)",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B0BCH2FH5H' AND currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B0BCH2FH5H' AND currency = 'USD';",
     "vector_query_text": "asin:B0BCH2FH5H",
     "ground_truth_asins": [
       "B0BCH2FH5H"
@@ -271,7 +271,7 @@
     "complexity": "complex",
     "query_type": "key_lookup_with_join_predicate",
     "description": "Retrieve asin = B007QW6NQ0 AND currency = 'USD' (redundant predicate stress test)",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B007QW6NQ0' AND currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B007QW6NQ0' AND currency = 'USD';",
     "vector_query_text": "asin:B007QW6NQ0",
     "ground_truth_asins": [
       "B007QW6NQ0"
@@ -285,7 +285,7 @@
     "complexity": "complex",
     "query_type": "nonexistent_key",
     "description": "Retrieve a key that does not exist in the dataset (edge case: expect empty result)",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B00000FAKE1';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B00000FAKE1';",
     "vector_query_text": "asin:B00000FAKE1",
     "ground_truth_asins": [],
     "ground_truth_size": 0,
@@ -297,7 +297,7 @@
     "complexity": "complex",
     "query_type": "case_variant_key",
     "description": "Retrieve using a lower-cased asin variant of B007QW6NQ0 (tests case sensitivity)",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'b007qw6nq0';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'b007qw6nq0';",
     "vector_query_text": "asin:b007qw6nq0",
     "ground_truth_asins": [],
     "ground_truth_size": 0,
@@ -309,7 +309,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B09G98L84Y",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B09G98L84Y';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B09G98L84Y';",
     "vector_query_text": "asin:B09G98L84Y",
     "ground_truth_asins": [
       "B09G98L84Y"
@@ -323,7 +323,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B08T1QN2YR",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B08T1QN2YR';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B08T1QN2YR';",
     "vector_query_text": "asin:B08T1QN2YR",
     "ground_truth_asins": [
       "B08T1QN2YR"
@@ -337,7 +337,7 @@
     "complexity": "simple",
     "query_type": "exact_key_lookup",
     "description": "Retrieve the full record for asin = B08K8S5DWT",
-    "sql_relational": "SELECT * FROM amzprod WHERE asin = 'B08K8S5DWT';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE asin = 'B08K8S5DWT';",
     "vector_query_text": "asin:B08K8S5DWT",
     "ground_truth_asins": [
       "B08K8S5DWT"
@@ -351,7 +351,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products with brand exactly 'Skechers'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand = 'Skechers';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand = 'Skechers';",
     "vector_query_text": "products made by Skechers",
     "ground_truth_asins": [
       "B079RJS67F",
@@ -368,7 +368,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products with brand exactly 'VEVOR'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand = 'VEVOR';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand = 'VEVOR';",
     "vector_query_text": "products made by VEVOR",
     "ground_truth_asins": [
       "B092TZXDJT",
@@ -385,7 +385,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products with brand exactly 'BOSCH'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand = 'BOSCH';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand = 'BOSCH';",
     "vector_query_text": "products made by BOSCH",
     "ground_truth_asins": [
       "B000BZG75Q",
@@ -401,7 +401,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products with brand exactly 'GearIT'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand = 'GearIT';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand = 'GearIT';",
     "vector_query_text": "products made by GearIT",
     "ground_truth_asins": [
       "B00XIG5IV4",
@@ -417,7 +417,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products with brand exactly 'Ambesonne'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand = 'Ambesonne';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand = 'Ambesonne';",
     "vector_query_text": "products made by Ambesonne",
     "ground_truth_asins": [
       "B078JXHTWR",
@@ -433,7 +433,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products with brand exactly 'AVERY'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand = 'AVERY';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand = 'AVERY';",
     "vector_query_text": "products made by AVERY",
     "ground_truth_asins": [
       "B0006VR8AS",
@@ -449,7 +449,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products whose top-level category is exactly 'Home Kitchen'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Home Kitchen%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Home Kitchen%';",
     "vector_query_text": "Home Kitchen products",
     "ground_truth_asins": [
       "B001CQEY3K",
@@ -593,7 +593,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products whose top-level category is exactly 'Electronics'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Electronics%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Electronics%';",
     "vector_query_text": "Electronics products",
     "ground_truth_asins": [
       "B000FAH6I4",
@@ -673,7 +673,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products whose top-level category is exactly 'Automotive'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Automotive%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Automotive%';",
     "vector_query_text": "Automotive products",
     "ground_truth_asins": [
       "B00080QHMM",
@@ -733,7 +733,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products whose top-level category is exactly 'Beauty'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Beauty%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Beauty%';",
     "vector_query_text": "Beauty products",
     "ground_truth_asins": [
       "B006L6A06Q",
@@ -777,7 +777,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products whose top-level category is exactly 'Sports Outdoors'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Sports Outdoors%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Sports Outdoors%';",
     "vector_query_text": "Sports Outdoors products",
     "ground_truth_asins": [
       "B000EMD5D8",
@@ -860,7 +860,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products whose top-level category is exactly 'Tools Home Improvement'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Tools Home Improvement%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Tools Home Improvement%';",
     "vector_query_text": "Tools Home Improvement products",
     "ground_truth_asins": [
       "B000UYV0WI",
@@ -963,7 +963,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products priced in currency = 'USD'",
-    "sql_relational": "SELECT * FROM amzprod WHERE currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE currency = 'USD';",
     "vector_query_text": "products priced in USD",
     "ground_truth_asins": [
       "1631097156",
@@ -1685,7 +1685,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products priced in currency = 'INR'",
-    "sql_relational": "SELECT * FROM amzprod WHERE currency = 'INR';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE currency = 'INR';",
     "vector_query_text": "products priced in INR",
     "ground_truth_asins": [
       "B006L6A06Q",
@@ -1729,7 +1729,7 @@
     "complexity": "moderate",
     "query_type": "normalized_text_equality",
     "description": "Find all products whose availability status normalizes to 'in stock' (raw values vary: 'In Stock', 'In Stock.', 'In stock')",
-    "sql_relational": "SELECT * FROM amzprod WHERE LOWER(TRIM(TRAILING '.' FROM availability)) LIKE 'in stock%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE LOWER(TRIM(TRAILING '.' FROM availability)) LIKE 'in stock%';",
     "vector_query_text": "products currently in stock",
     "ground_truth_asins": [
       "B00006IEBL",
@@ -2300,7 +2300,7 @@
     "complexity": "moderate",
     "query_type": "normalized_text_equality",
     "description": "Find all products whose weight unit normalizes to 'pounds' (raw: 'pounds','Pounds','lbs','lb','pound')",
-    "sql_relational": "SELECT * FROM amzprod WHERE LOWER(weight_unit) IN ('pounds','pound','lbs','lb');",
+    "sql_relational": "SELECT asin FROM amzprod WHERE LOWER(weight_unit) IN ('pounds','pound','lbs','lb');",
     "vector_query_text": "products measured in pounds",
     "ground_truth_asins": [
       "B0006VR8AS",
@@ -2605,7 +2605,7 @@
     "complexity": "moderate",
     "query_type": "multi_field_AND",
     "description": "Find products in 'Electronics' AND currency='USD'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Electronics%' AND currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Electronics%' AND currency = 'USD';",
     "vector_query_text": "Electronics products priced in USD",
     "ground_truth_asins": [
       "B000FAH6I4",
@@ -2685,7 +2685,7 @@
     "complexity": "moderate",
     "query_type": "multi_field_AND",
     "description": "Find products in 'Home Kitchen' AND availability='In Stock'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Home Kitchen%' AND availability = 'In Stock';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Home Kitchen%' AND availability = 'In Stock';",
     "vector_query_text": "Home Kitchen products that are in stock",
     "ground_truth_asins": [
       "B001CQEY3K",
@@ -2791,7 +2791,7 @@
     "complexity": "moderate",
     "query_type": "multi_field_AND",
     "description": "Find products in 'Automotive' AND currency='USD'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Automotive%' AND currency = 'USD';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Automotive%' AND currency = 'USD';",
     "vector_query_text": "Automotive products priced in USD",
     "ground_truth_asins": [
       "B00080QHMM",
@@ -2851,7 +2851,7 @@
     "complexity": "complex",
     "query_type": "negation",
     "description": "Find all products NOT made by brand 'Skechers'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand <> 'Skechers' OR brand IS NULL;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand <> 'Skechers' OR brand IS NULL;",
     "vector_query_text": "products not made by Skechers",
     "ground_truth_asins": [
       "1631097156",
@@ -3602,7 +3602,7 @@
     "complexity": "complex",
     "query_type": "negation",
     "description": "Find all products NOT made by brand 'VEVOR'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand <> 'VEVOR' OR brand IS NULL;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand <> 'VEVOR' OR brand IS NULL;",
     "vector_query_text": "products not made by VEVOR",
     "ground_truth_asins": [
       "1631097156",
@@ -4353,7 +4353,7 @@
     "complexity": "complex",
     "query_type": "negation",
     "description": "Find all products NOT made by brand 'BOSCH'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand <> 'BOSCH' OR brand IS NULL;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand <> 'BOSCH' OR brand IS NULL;",
     "vector_query_text": "products not made by BOSCH",
     "ground_truth_asins": [
       "1631097156",
@@ -5105,7 +5105,7 @@
     "complexity": "complex",
     "query_type": "IN_list",
     "description": "Find products whose brand is in ['Skechers', 'VEVOR']",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand IN ('Skechers', 'VEVOR');",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand IN ('Skechers', 'VEVOR');",
     "vector_query_text": "products made by Skechers or VEVOR",
     "ground_truth_asins": [
       "B079RJS67F",
@@ -5126,7 +5126,7 @@
     "complexity": "complex",
     "query_type": "OR_categories",
     "description": "Find products in category 'Electronics' OR 'Automotive'",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Electronics%' OR categories LIKE 'Automotive%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Electronics%' OR categories LIKE 'Automotive%';",
     "vector_query_text": "Electronics or Automotive products",
     "ground_truth_asins": [
       "B00080QHMM",
@@ -5253,7 +5253,7 @@
     "complexity": "simple",
     "query_type": "single_field_equality",
     "description": "Find all products with brand exactly 'Generic'",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand = 'Generic';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand = 'Generic';",
     "vector_query_text": "products made by Generic",
     "ground_truth_asins": [
       "B0CF1N2HKN",
@@ -5268,7 +5268,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 0 and 15 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 0 AND final_price < 15;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 0 AND final_price < 15;",
     "vector_query_text": "products priced between $0 and $15",
     "ground_truth_asins": [
       "1631097156",
@@ -5472,7 +5472,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 15 and 30 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 15 AND final_price < 30;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 15 AND final_price < 30;",
     "vector_query_text": "products priced between $15 and $30",
     "ground_truth_asins": [
       "B00006IEBL",
@@ -5687,7 +5687,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 30 and 60 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 30 AND final_price < 60;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 30 AND final_price < 60;",
     "vector_query_text": "products priced between $30 and $60",
     "ground_truth_asins": [
       "B0006VR8AS",
@@ -5836,7 +5836,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 60 and 100 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 60 AND final_price < 100;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 60 AND final_price < 100;",
     "vector_query_text": "products priced between $60 and $100",
     "ground_truth_asins": [
       "B001C67HCK",
@@ -5923,7 +5923,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 100 and 250 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 100 AND final_price < 250;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 100 AND final_price < 250;",
     "vector_query_text": "products priced between $100 and $250",
     "ground_truth_asins": [
       "B000FAH6I4",
@@ -6025,7 +6025,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 250 and 3500 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 250 AND final_price < 3500;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 250 AND final_price < 3500;",
     "vector_query_text": "products priced between $250 and $3500",
     "ground_truth_asins": [
       "B000JKKNSK",
@@ -6088,7 +6088,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with rating in [4.5, 5.01)",
-    "sql_relational": "SELECT * FROM amzprod WHERE rating >= 4.5 AND rating < 5.01;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE rating >= 4.5 AND rating < 5.01;",
     "vector_query_text": "products rated between 4.5 and 5.01 stars",
     "ground_truth_asins": [
       "1631097156",
@@ -6470,7 +6470,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with rating in [4.0, 4.5)",
-    "sql_relational": "SELECT * FROM amzprod WHERE rating >= 4.0 AND rating < 4.5;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE rating >= 4.0 AND rating < 4.5;",
     "vector_query_text": "products rated between 4.0 and 4.5 stars",
     "ground_truth_asins": [
       "B0006VR8AS",
@@ -6791,7 +6791,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with rating in [2.5, 4.0)",
-    "sql_relational": "SELECT * FROM amzprod WHERE rating >= 2.5 AND rating < 4.0;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE rating >= 2.5 AND rating < 4.0;",
     "vector_query_text": "products rated between 2.5 and 4.0 stars",
     "ground_truth_asins": [
       "B000BZG75Q",
@@ -6869,7 +6869,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range",
     "description": "Find products with discount percentage in [0, 20)",
-    "sql_relational": "SELECT * FROM amzprod WHERE discount >= 0 AND discount < 20;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE discount >= 0 AND discount < 20;",
     "vector_query_text": "products discounted between 0% and 20%",
     "ground_truth_asins": [
       "B000BZG75Q",
@@ -7179,7 +7179,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range",
     "description": "Find products with discount percentage in [20, 50)",
-    "sql_relational": "SELECT * FROM amzprod WHERE discount >= 20 AND discount < 50;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE discount >= 20 AND discount < 50;",
     "vector_query_text": "products discounted between 20% and 50%",
     "ground_truth_asins": [
       "B00006IEBL",
@@ -7437,7 +7437,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range",
     "description": "Find products with discount percentage in [50, 100)",
-    "sql_relational": "SELECT * FROM amzprod WHERE discount >= 50 AND discount < 100;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE discount >= 50 AND discount < 100;",
     "vector_query_text": "products discounted between 50% and 100%",
     "ground_truth_asins": [
       "B003IHVN2G",
@@ -7492,7 +7492,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range_mixed_units",
     "description": "Find products with raw weight value in [0, 1) regardless of unit (tests unit-mixing pitfall)",
-    "sql_relational": "SELECT * FROM amzprod WHERE weight >= 0 AND weight < 1;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE weight >= 0 AND weight < 1;",
     "vector_query_text": "products weighing between 0 and 1 in whatever unit is recorded",
     "ground_truth_asins": [
       "B00080QHMM",
@@ -7607,7 +7607,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range_mixed_units",
     "description": "Find products with raw weight value in [1, 5) regardless of unit (tests unit-mixing pitfall)",
-    "sql_relational": "SELECT * FROM amzprod WHERE weight >= 1 AND weight < 5;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE weight >= 1 AND weight < 5;",
     "vector_query_text": "products weighing between 1 and 5 in whatever unit is recorded",
     "ground_truth_asins": [
       "1631097156",
@@ -7967,7 +7967,7 @@
     "complexity": "moderate",
     "query_type": "date_range",
     "description": "Find products first available between 2009 and 2015",
-    "sql_relational": "SELECT * FROM amzprod WHERE date_first_available >= '2009-01-01' AND date_first_available < '2015-01-01';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE date_first_available >= '2009-01-01' AND date_first_available < '2015-01-01';",
     "vector_query_text": "products first listed between 2009 and 2015",
     "ground_truth_asins": [
       "B000UYV0WI",
@@ -8053,7 +8053,7 @@
     "complexity": "moderate",
     "query_type": "date_range",
     "description": "Find products first available between 2015 and 2020",
-    "sql_relational": "SELECT * FROM amzprod WHERE date_first_available >= '2015-01-01' AND date_first_available < '2020-01-01';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE date_first_available >= '2015-01-01' AND date_first_available < '2020-01-01';",
     "vector_query_text": "products first listed between 2015 and 2020",
     "ground_truth_asins": [
       "B001J221JQ",
@@ -8221,7 +8221,7 @@
     "complexity": "moderate",
     "query_type": "date_range",
     "description": "Find products first available between 2020 and 2023",
-    "sql_relational": "SELECT * FROM amzprod WHERE date_first_available >= '2020-01-01' AND date_first_available < '2023-01-01';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE date_first_available >= '2020-01-01' AND date_first_available < '2023-01-01';",
     "vector_query_text": "products first listed between 2020 and 2023",
     "ground_truth_asins": [
       "B001D2X9WU",
@@ -8491,7 +8491,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range",
     "description": "Find products with images_count in [0, 2)",
-    "sql_relational": "SELECT * FROM amzprod WHERE images_count >= 0 AND images_count < 2;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE images_count >= 0 AND images_count < 2;",
     "vector_query_text": "products with between 0 and 2 images",
     "ground_truth_asins": [
       "B00006IEBL",
@@ -9097,7 +9097,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range",
     "description": "Find products with images_count in [2, 5)",
-    "sql_relational": "SELECT * FROM amzprod WHERE images_count >= 2 AND images_count < 5;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE images_count >= 2 AND images_count < 5;",
     "vector_query_text": "products with between 2 and 5 images",
     "ground_truth_asins": [
       "1631097156",
@@ -9133,7 +9133,7 @@
     "complexity": "moderate",
     "query_type": "numeric_range",
     "description": "Find products with images_count in [5, 10)",
-    "sql_relational": "SELECT * FROM amzprod WHERE images_count >= 5 AND images_count < 10;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE images_count >= 5 AND images_count < 10;",
     "vector_query_text": "products with between 5 and 10 images",
     "ground_truth_asins": [
       "B0001VUZ3A",
@@ -9266,7 +9266,7 @@
     "complexity": "complex",
     "query_type": "range_plus_orderby_limit",
     "description": "Find the 10 cheapest products under $30 with rating >= 4.5, sorted by price ascending",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price < 30 AND rating >= 4.5 ORDER BY final_price ASC LIMIT 10;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price < 30 AND rating >= 4.5 ORDER BY final_price ASC LIMIT 10;",
     "vector_query_text": "cheapest highly-rated products under $30",
     "ground_truth_asins": [
       "B005ZM8XJS",
@@ -9289,7 +9289,7 @@
     "complexity": "complex",
     "query_type": "compound_range_AND",
     "description": "Find products priced $50-$200 AND discounted at least 20%",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price BETWEEN 50 AND 200 AND discount >= 20;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price BETWEEN 50 AND 200 AND discount >= 20;",
     "vector_query_text": "mid-priced products with at least 20% discount",
     "ground_truth_asins": [
       "B001C67HCK",
@@ -9369,7 +9369,7 @@
     "complexity": "complex",
     "query_type": "three_way_compound_range",
     "description": "Find products with rating>=4.0 AND images_count>=3 AND final_price<100",
-    "sql_relational": "SELECT * FROM amzprod WHERE rating >= 4.0 AND images_count >= 3 AND final_price < 100;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE rating >= 4.0 AND images_count >= 3 AND final_price < 100;",
     "vector_query_text": "well-rated, well-photographed products under $100",
     "ground_truth_asins": [
       "B0001VUZ3A",
@@ -9488,7 +9488,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 0 and 10 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 0 AND final_price < 10;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 0 AND final_price < 10;",
     "vector_query_text": "products priced between $0 and $10",
     "ground_truth_asins": [
       "1631097156",
@@ -9596,7 +9596,7 @@
     "complexity": "simple",
     "query_type": "numeric_range",
     "description": "Find products with final_price between 10 and 100 (USD)",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price >= 10 AND final_price < 100;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price >= 10 AND final_price < 100;",
     "vector_query_text": "products priced between $10 and $100",
     "ground_truth_asins": [
       "B00006IEBL",
@@ -10117,7 +10117,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Waterproof solar-powered outdoor lights\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Waterproof%' OR description ILIKE '%Waterproof%' OR features ILIKE '%Waterproof%') OR (title ILIKE '%outdoor%' OR description ILIKE '%outdoor%' OR features ILIKE '%outdoor%') OR (title ILIKE '%solar light%' OR description ILIKE '%solar light%' OR features ILIKE '%solar light%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Waterproof%' OR description ILIKE '%Waterproof%' OR features ILIKE '%Waterproof%') OR (title ILIKE '%outdoor%' OR description ILIKE '%outdoor%' OR features ILIKE '%outdoor%') OR (title ILIKE '%solar light%' OR description ILIKE '%solar light%' OR features ILIKE '%solar light%');",
     "vector_query_text": "Waterproof solar-powered outdoor lights",
     "ground_truth_asins": [
       "B07V5LK5J3",
@@ -10132,7 +10132,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Wireless Bluetooth headphones\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Wireless%' OR description ILIKE '%Wireless%' OR features ILIKE '%Wireless%') OR (title ILIKE '%Bluetooth headphones%' OR description ILIKE '%Bluetooth headphones%' OR features ILIKE '%Bluetooth headphones%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Wireless%' OR description ILIKE '%Wireless%' OR features ILIKE '%Wireless%') OR (title ILIKE '%Bluetooth headphones%' OR description ILIKE '%Bluetooth headphones%' OR features ILIKE '%Bluetooth headphones%');",
     "vector_query_text": "Wireless Bluetooth headphones",
     "ground_truth_asins": [
       "B0BK8QY1JB",
@@ -10149,7 +10149,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Kids swimming fins for beginners\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Kids%' OR description ILIKE '%Kids%' OR features ILIKE '%Kids%') OR (title ILIKE '%swimming fins%' OR description ILIKE '%swimming fins%' OR features ILIKE '%swimming fins%') OR (title ILIKE '%beginners%' OR description ILIKE '%beginners%' OR features ILIKE '%beginners%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Kids%' OR description ILIKE '%Kids%' OR features ILIKE '%Kids%') OR (title ILIKE '%swimming fins%' OR description ILIKE '%swimming fins%' OR features ILIKE '%swimming fins%') OR (title ILIKE '%beginners%' OR description ILIKE '%beginners%' OR features ILIKE '%beginners%');",
     "vector_query_text": "Kids swimming fins for beginners",
     "ground_truth_asins": [
       "B0BXTD29M5"
@@ -10163,7 +10163,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Toilet paper for household use\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Toilet paper%' OR description ILIKE '%Toilet paper%' OR features ILIKE '%Toilet paper%') OR (title ILIKE '%household%' OR description ILIKE '%household%' OR features ILIKE '%household%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Toilet paper%' OR description ILIKE '%Toilet paper%' OR features ILIKE '%Toilet paper%') OR (title ILIKE '%household%' OR description ILIKE '%household%' OR features ILIKE '%household%');",
     "vector_query_text": "Toilet paper for household use",
     "ground_truth_asins": [
       "B00O3BLNGM",
@@ -10178,7 +10178,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Espresso machine cleaning tablets\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Espresso machine%' OR description ILIKE '%Espresso machine%' OR features ILIKE '%Espresso machine%') OR (title ILIKE '%cleaning tablets%' OR description ILIKE '%cleaning tablets%' OR features ILIKE '%cleaning tablets%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Espresso machine%' OR description ILIKE '%Espresso machine%' OR features ILIKE '%Espresso machine%') OR (title ILIKE '%cleaning tablets%' OR description ILIKE '%cleaning tablets%' OR features ILIKE '%cleaning tablets%');",
     "vector_query_text": "Espresso machine cleaning tablets",
     "ground_truth_asins": [
       "B00NI4VHL6"
@@ -10192,7 +10192,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Garden trellis for climbing plants\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Garden trellis%' OR description ILIKE '%Garden trellis%' OR features ILIKE '%Garden trellis%') OR (title ILIKE '%climbing plants%' OR description ILIKE '%climbing plants%' OR features ILIKE '%climbing plants%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Garden trellis%' OR description ILIKE '%Garden trellis%' OR features ILIKE '%Garden trellis%') OR (title ILIKE '%climbing plants%' OR description ILIKE '%climbing plants%' OR features ILIKE '%climbing plants%');",
     "vector_query_text": "Garden trellis for climbing plants",
     "ground_truth_asins": [
       "B0BTH8F4CV"
@@ -10206,7 +10206,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Dimmable LED light bulbs\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Dimmable%' OR description ILIKE '%Dimmable%' OR features ILIKE '%Dimmable%') OR (title ILIKE '%LED light bulbs%' OR description ILIKE '%LED light bulbs%' OR features ILIKE '%LED light bulbs%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Dimmable%' OR description ILIKE '%Dimmable%' OR features ILIKE '%Dimmable%') OR (title ILIKE '%LED light bulbs%' OR description ILIKE '%LED light bulbs%' OR features ILIKE '%LED light bulbs%');",
     "vector_query_text": "Dimmable LED light bulbs",
     "ground_truth_asins": [
       "B08QSHFGXX",
@@ -10221,7 +10221,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Flea and tick collar for dogs\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Flea and tick collar%' OR description ILIKE '%Flea and tick collar%' OR features ILIKE '%Flea and tick collar%') OR (title ILIKE '%dogs%' OR description ILIKE '%dogs%' OR features ILIKE '%dogs%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Flea and tick collar%' OR description ILIKE '%Flea and tick collar%' OR features ILIKE '%Flea and tick collar%') OR (title ILIKE '%dogs%' OR description ILIKE '%dogs%' OR features ILIKE '%dogs%');",
     "vector_query_text": "Flea and tick collar for dogs",
     "ground_truth_asins": [
       "B00WMMMHNM"
@@ -10235,14 +10235,15 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Compact waterproof Bluetooth speaker with rich bass for beach and pool trips\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%waterproof Bluetooth speaker%' OR description ILIKE '%waterproof Bluetooth speaker%' OR features ILIKE '%waterproof Bluetooth speaker%') OR (title ILIKE '%rich bass%' OR description ILIKE '%rich bass%' OR features ILIKE '%rich bass%') OR (title ILIKE '%beach and pool trips%' OR description ILIKE '%beach and pool trips%' OR features ILIKE '%beach and pool trips%') OR (title ILIKE '%patio light%' OR description ILIKE '%patio light%' OR features ILIKE '%patio light%') OR (title ILIKE '%solar light%' OR description ILIKE '%solar light%' OR features ILIKE '%solar light%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%waterproof Bluetooth speaker%' OR description ILIKE '%waterproof Bluetooth speaker%' OR features ILIKE '%waterproof Bluetooth speaker%') OR (title ILIKE '%rich bass%' OR description ILIKE '%rich bass%' OR features ILIKE '%rich bass%') OR (title ILIKE '%beach and pool trips%' OR description ILIKE '%beach and pool trips%' OR features ILIKE '%beach and pool trips%');",
     "vector_query_text": "Compact waterproof Bluetooth speaker with rich bass for beach and pool trips",
     "ground_truth_asins": [
       "B07TRQ9JSH",
       "B08BKY3KVL",
-      "B09Q2R6FSP"
+      "B09Q2R6FSP",
+      "B0B1QQYMT2"
     ],
-    "ground_truth_size": 3,
+    "ground_truth_size": 4,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10251,7 +10252,7 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Space-saving adjustable dumbbell set for a small home gym\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%dumbbell%' OR description ILIKE '%dumbbell%' OR features ILIKE '%dumbbell%') OR (title ILIKE '%gym%' OR description ILIKE '%gym%' OR features ILIKE '%gym%') OR (title ILIKE '%adjustable%' OR description ILIKE '%adjustable%' OR features ILIKE '%adjustable%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%dumbbell%' OR description ILIKE '%dumbbell%' OR features ILIKE '%dumbbell%') OR (title ILIKE '%gym%' OR description ILIKE '%gym%' OR features ILIKE '%gym%') OR (title ILIKE '%adjustable%' OR description ILIKE '%adjustable%' OR features ILIKE '%adjustable%');",
     "vector_query_text": "Space-saving adjustable dumbbell set for a small home gym",
     "ground_truth_asins": [
       "B09K3W89ZP",
@@ -10266,13 +10267,14 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Lightweight anti-aging face serum with Vitamin C for sensitive skin\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%serum with Vitamin C%' OR description ILIKE '%serum with Vitamin C%' OR features ILIKE '%serum with Vitamin C%') OR (title ILIKE '%anti-aging%' OR description ILIKE '%anti-aging%' OR features ILIKE '%anti-aging%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%serum with Vitamin C%' OR description ILIKE '%serum with Vitamin C%' OR features ILIKE '%serum with Vitamin C%') OR (title ILIKE '%anti-aging%' OR description ILIKE '%anti-aging%' OR features ILIKE '%anti-aging%');",
     "vector_query_text": "Lightweight anti-aging face serum with Vitamin C for sensitive skin",
     "ground_truth_asins": [
       "B00K3TVJMQ",
-      "B0BN3WQB92"
+      "B0BN3WQB92",
+      "B0BT7B7P5T"
     ],
-    "ground_truth_size": 2,
+    "ground_truth_size": 3,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10281,7 +10283,7 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Warm white dimmable under-cabinet LED lighting for a modern kitchen remodel\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Warm white%' OR description ILIKE '%Warm white%' OR features ILIKE '%Warm white%') OR (title ILIKE '%LED%' OR description ILIKE '%LED%' OR features ILIKE '%LED%') OR (title ILIKE '%modern kitchen remodel%' OR description ILIKE '%modern kitchen remodel%' OR features ILIKE '%modern kitchen remodel%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Warm white%' OR description ILIKE '%Warm white%' OR features ILIKE '%Warm white%') OR (title ILIKE '%LED%' OR description ILIKE '%LED%' OR features ILIKE '%LED%') OR (title ILIKE '%modern kitchen remodel%' OR description ILIKE '%modern kitchen remodel%' OR features ILIKE '%modern kitchen remodel%');",
     "vector_query_text": "Warm white dimmable under-cabinet LED lighting for a modern kitchen remodel",
     "ground_truth_asins": [
       "B06XXSR7CQ",
@@ -10296,7 +10298,7 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Compact under-desk treadmill suitable for a small home office\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%treadmill%' OR description ILIKE '%treadmill%' OR features ILIKE '%treadmill%') OR (title ILIKE '%small home office%' OR description ILIKE '%small home office%' OR features ILIKE '%small home office%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%treadmill%' OR description ILIKE '%treadmill%' OR features ILIKE '%treadmill%') OR (title ILIKE '%small home office%' OR description ILIKE '%small home office%' OR features ILIKE '%small home office%');",
     "vector_query_text": "Compact under-desk treadmill suitable for a small home office",
     "ground_truth_asins": [
       "B0CW5RQM3R"
@@ -10310,13 +10312,14 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Comfortable reflective dog harness for safe evening walks and daily outdoor exercise\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Comfortable%' OR description ILIKE '%Comfortable%' OR features ILIKE '%Comfortable%') OR (title ILIKE '%dog harness%' OR description ILIKE '%dog harness%' OR features ILIKE '%dog harness%') OR (title ILIKE '%walks and daily outdoor exercise%' OR description ILIKE '%walks and daily outdoor exercise%' OR features ILIKE '%walks and daily outdoor exercise%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Comfortable%' OR description ILIKE '%Comfortable%' OR features ILIKE '%Comfortable%') OR (title ILIKE '%dog harness%' OR description ILIKE '%dog harness%' OR features ILIKE '%dog harness%') OR (title ILIKE '%walks and daily outdoor exercise%' OR description ILIKE '%walks and daily outdoor exercise%' OR features ILIKE '%walks and daily outdoor exercise%');",
     "vector_query_text": "Comfortable reflective dog harness for safe evening walks and daily outdoor exercise",
     "ground_truth_asins": [
       "B06XFLHM81",
-      "B09GF8GBF6"
+      "B09GF8GBF6",
+      "B0B3WVR4VQ"
     ],
-    "ground_truth_size": 2,
+    "ground_truth_size": 3,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10325,16 +10328,17 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Lightweight, easy-to-carry camping gear for outdoor sports enthusiasts\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%camping gear%' OR description ILIKE '%camping gear%' OR features ILIKE '%camping gear%') OR (title ILIKE '%outdoor sports%' OR description ILIKE '%outdoor sports%' OR features ILIKE '%outdoor sports%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%camping gear%' OR description ILIKE '%camping gear%' OR features ILIKE '%camping gear%') OR (title ILIKE '%outdoor sports%' OR description ILIKE '%outdoor sports%' OR features ILIKE '%outdoor sports%');",
     "vector_query_text": "Lightweight, easy-to-carry camping gear for outdoor sports enthusiasts",
     "ground_truth_asins": [
       "B0776W7JM5",
       "B077P6TTXD",
       "B08X9FK4RB",
       "B09338BBCG",
+      "B09QQTX1H8",
       "B0CQPP5ZP2"
     ],
-    "ground_truth_size": 5,
+    "ground_truth_size": 6,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10343,14 +10347,15 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Natural hair-care products that reduce hair fall and boost growth\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%hair growth%' OR description ILIKE '%hair growth%' OR features ILIKE '%hair growth%') AND (title ILIKE '%hair fall%' OR description ILIKE '%hair fall%' OR features ILIKE '%hair fall%') AND (title ILIKE '%hair oil%' OR description ILIKE '%hair oil%' OR features ILIKE '%hair oil%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%hair growth%' OR description ILIKE '%hair growth%' OR features ILIKE '%hair growth%') AND (title ILIKE '%hair fall%' OR description ILIKE '%hair fall%' OR features ILIKE '%hair fall%') AND (title ILIKE '%hair oil%' OR description ILIKE '%hair oil%' OR features ILIKE '%hair oil%');",
     "vector_query_text": "Natural hair-care products that reduce hair fall and boost growth",
     "ground_truth_asins": [
       "B004J58WI4",
       "B078Q55M95",
+      "B08MM9WKGV",
       "B0CNZ6ZV14"
     ],
-    "ground_truth_size": 3,
+    "ground_truth_size": 4,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10359,7 +10364,7 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Reliable phone or tablet charging cables compatible with multiple device brands\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%charging cables%' OR description ILIKE '%charging cables%' OR features ILIKE '%charging cables%') OR (title ILIKE '%multiple device brands%' OR description ILIKE '%multiple device brands%' OR features ILIKE '%multiple device brands%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%charging cables%' OR description ILIKE '%charging cables%' OR features ILIKE '%charging cables%') OR (title ILIKE '%multiple device brands%' OR description ILIKE '%multiple device brands%' OR features ILIKE '%multiple device brands%');",
     "vector_query_text": "Reliable phone or tablet charging cables compatible with multiple device brands",
     "ground_truth_asins": [
       "B0C2PH15JW",
@@ -10374,16 +10379,40 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Products reviewers praise for surviving heavy daily use despite a low purchase price\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%heavy daily use%' OR description ILIKE '%heavy daily use%' OR features ILIKE '%heavy daily use%') OR (title ILIKE '%low purchase price%' OR description ILIKE '%low purchase price%' OR features ILIKE '%low purchase price%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%heavy daily use%' OR description ILIKE '%heavy daily use%' OR features ILIKE '%heavy daily use%') OR (title ILIKE '%low purchase price%' OR description ILIKE '%low purchase price%' OR features ILIKE '%low purchase price%');",
     "vector_query_text": "Products reviewers praise for surviving heavy daily use despite a low purchase price",
     "ground_truth_asins": [
-      "B00I28F9UI",
+      "B00080QHMM",
+      "B000EMD5D8",
+      "B000JKKNSK",
+      "B001UO05YG",
+      "B003C5RKE4",
+      "B009S97AUW",
+      "B00NPA2WEY",
       "B00WEVLGEW",
+      "B01EBLY81U",
+      "B01LWP349M",
       "B072JN1K8G",
-      "B09SFNRL6W",
-      "B0BMLST3SZ"
+      "B07MQ3C8G3",
+      "B07QNR7LTH",
+      "B07XQHNY45",
+      "B082H8NVZF",
+      "B083S6S7VG",
+      "B087WV6FXB",
+      "B08HHJSNM9",
+      "B094TJ5FBF",
+      "B094V8KXQV",
+      "B099H8N6MN",
+      "B09KBT7FY6",
+      "B09KXCVYQ6",
+      "B0B2X3DH8Q",
+      "B0C28SPGJM",
+      "B0C3GRM19Y",
+      "B0C73CBMKT",
+      "B0CBLGHG1F",
+      "B0CN8RQYDG"
     ],
-    "ground_truth_size": 5,
+    "ground_truth_size": 29,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10392,15 +10421,23 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Thoughtful gift ideas for someone who loves gardening and relaxing outdoors\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%gardening%' OR description ILIKE '%gardening%' OR features ILIKE '%gardening%') OR (title ILIKE '%relaxing outdoors%' OR description ILIKE '%relaxing outdoors%' OR features ILIKE '%relaxing outdoors%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%gardening%' OR description ILIKE '%gardening%' OR features ILIKE '%gardening%') OR (title ILIKE '%relaxing outdoors%' OR description ILIKE '%relaxing outdoors%' OR features ILIKE '%relaxing outdoors%');",
     "vector_query_text": "Thoughtful gift ideas for someone who loves gardening and relaxing outdoors",
     "ground_truth_asins": [
-      "B01K119TPY",
-      "B077P6TTXD",
-      "B0BL6RM9WX",
-      "B0CMSQZGLC"
+      "B00USP3Q4Y",
+      "B015G94Q54",
+      "B018KV9N4O",
+      "B01D1S4KD0",
+      "B076MFM8LX",
+      "B07MQ3C8G3",
+      "B07V5LK5J3",
+      "B083CBSNQ5",
+      "B08X9FK4RB",
+      "B0BTH8F4CV",
+      "B0C3GRM19Y",
+      "B0CHP3XNVD"
     ],
-    "ground_truth_size": 4,
+    "ground_truth_size": 12,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10409,15 +10446,26 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Electronics accessories where reviewers report disappointment despite strong marketing claims\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Electronics%' OR description ILIKE '%Electronics%' OR features ILIKE '%Electronics%') OR (title ILIKE '%disappointment%' OR description ILIKE '%disappointment%' OR features ILIKE '%disappointment%') OR (title ILIKE '%strong marketing claims%' OR description ILIKE '%strong marketing claims%' OR features ILIKE '%strong marketing claims%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Electronics%' OR description ILIKE '%Electronics%' OR features ILIKE '%Electronics%') OR (title ILIKE '%disappointment%' OR description ILIKE '%disappointment%' OR features ILIKE '%disappointment%') OR (title ILIKE '%strong marketing claims%' OR description ILIKE '%strong marketing claims%' OR features ILIKE '%strong marketing claims%');",
     "vector_query_text": "Electronics accessories where reviewers report disappointment despite strong marketing claims",
     "ground_truth_asins": [
-      "B07GVR1XLS",
-      "B09191FSKN",
-      "B09C6SKF7Q",
-      "B0B1QQYMT2"
+      "B004YCUDMU",
+      "B01CO26G5Y",
+      "B075454YKR",
+      "B0784SSRZS",
+      "B088CTW44F",
+      "B089K5PVBF",
+      "B08SBVRYVH",
+      "B094RHL4CT",
+      "B099ZK3ZQ6",
+      "B09K3NFSCF",
+      "B09NBLVKXJ",
+      "B09WQQFNYM",
+      "B0BBTB55BF",
+      "B0BZRQPJ4B",
+      "B0C6JMP9LH"
     ],
-    "ground_truth_size": 4,
+    "ground_truth_size": 15,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10426,7 +10474,7 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Comfort and skincare products appropriate for someone recovering from surgery\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%skincare%' OR description ILIKE '%skincare%' OR features ILIKE '%skincare%') OR (title ILIKE '%recovering from surgery%' OR description ILIKE '%recovering from surgery%' OR features ILIKE '%recovering from surgery%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%skincare%' OR description ILIKE '%skincare%' OR features ILIKE '%skincare%') OR (title ILIKE '%recovering from surgery%' OR description ILIKE '%recovering from surgery%' OR features ILIKE '%recovering from surgery%');",
     "vector_query_text": "Comfort and skincare products appropriate for someone recovering from surgery",
     "ground_truth_asins": [
       "B00NPA2WEY",
@@ -10442,7 +10490,7 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Products that balance safety and comfort for owners of active, high-energy dogs\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%safety and comfort%' OR description ILIKE '%safety and comfort%' OR features ILIKE '%safety and comfort%') OR (title ILIKE '%high-energy%' OR description ILIKE '%high-energy%' OR features ILIKE '%high-energy%') OR (title ILIKE '%dogs%' OR description ILIKE '%dogs%' OR features ILIKE '%dogs%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%safety and comfort%' OR description ILIKE '%safety and comfort%' OR features ILIKE '%safety and comfort%') OR (title ILIKE '%high-energy%' OR description ILIKE '%high-energy%' OR features ILIKE '%high-energy%') OR (title ILIKE '%dogs%' OR description ILIKE '%dogs%' OR features ILIKE '%dogs%');",
     "vector_query_text": "Products that balance safety and comfort for owners of active, high-energy dogs",
     "ground_truth_asins": [
       "B06XFLHM81",
@@ -10458,7 +10506,7 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Multi-functional furniture that serves more than one purpose in small apartments\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Multi-functional%' OR description ILIKE '%Multi-functional%' OR features ILIKE '%Multi-functional%') OR (title ILIKE '%furniture%' OR description ILIKE '%furniture%' OR features ILIKE '%furniture%') OR (title ILIKE '%small apartments%' OR description ILIKE '%small apartments%' OR features ILIKE '%small apartments%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Multi-functional%' OR description ILIKE '%Multi-functional%' OR features ILIKE '%Multi-functional%') OR (title ILIKE '%furniture%' OR description ILIKE '%furniture%' OR features ILIKE '%furniture%') OR (title ILIKE '%small apartments%' OR description ILIKE '%small apartments%' OR features ILIKE '%small apartments%');",
     "vector_query_text": "Multi-functional furniture that serves more than one purpose in small apartments",
     "ground_truth_asins": [
       "B08CS35J2T",
@@ -10475,14 +10523,24 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Items with mixed reviews on durability but consistently praised for value for money\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%mixed reviews%' OR description ILIKE '%mixed reviews%' OR features ILIKE '%mixed reviews%') OR (title ILIKE '%durability%' OR description ILIKE '%durability%' OR features ILIKE '%durability%') OR (title ILIKE '%budget%' OR description ILIKE '%budget%' OR features ILIKE '%budget%') OR (title ILIKE '%affordable%' OR description ILIKE '%affordable%' OR features ILIKE '%affordable%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%mixed reviews%' OR description ILIKE '%mixed reviews%' OR features ILIKE '%mixed reviews%') OR (title ILIKE '%durability%' OR description ILIKE '%durability%' OR features ILIKE '%durability%') OR (title ILIKE '%budget%' OR description ILIKE '%budget%' OR features ILIKE '%budget%') OR (title ILIKE '%affordable%' OR description ILIKE '%affordable%' OR features ILIKE '%affordable%');",
     "vector_query_text": "Items with mixed reviews on durability but consistently praised for value for money",
     "ground_truth_asins": [
-      "B000FAH6I4",
-      "B088CTW44F",
-      "B08XBN75NS"
+      "B00080QHMM",
+      "B009B9H8ME",
+      "B00D149A44",
+      "B0746HHRQF",
+      "B0784SSRZS",
+      "B07NLKLFNB",
+      "B08R6LF7PM",
+      "B091BXT9C6",
+      "B095C8Q1X6",
+      "B09QV3PWGZ",
+      "B09TKCY9HY",
+      "B0BL6RM9WX",
+      "CIYAGPOOU"
     ],
-    "ground_truth_size": 3,
+    "ground_truth_size": 13,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10491,13 +10549,21 @@
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Eco-friendly, sustainable home-improvement products made with recycled materials\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT * FROM amzprod WHERE (title ILIKE '%Eco-friendly%' OR description ILIKE '%Eco-friendly%' OR features ILIKE '%Eco-friendly%') OR (title ILIKE '%sustainable%' OR description ILIKE '%sustainable%' OR features ILIKE '%sustainable%') OR (title ILIKE '%recycled materials%' OR description ILIKE '%recycled materials%' OR features ILIKE '%recycled materials%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Eco-friendly%' OR description ILIKE '%Eco-friendly%' OR features ILIKE '%Eco-friendly%') OR (title ILIKE '%sustainable%' OR description ILIKE '%sustainable%' OR features ILIKE '%sustainable%') OR (title ILIKE '%recycled materials%' OR description ILIKE '%recycled materials%' OR features ILIKE '%recycled materials%');",
     "vector_query_text": "Eco-friendly, sustainable home-improvement products made with recycled materials",
     "ground_truth_asins": [
-      "B07V5LK5J3",
-      "B0C3GRM19Y"
+      "B00Q2YGNOU",
+      "B079YW5RT8",
+      "B08PK7W23K",
+      "B08SRGG4XG",
+      "B095PGKMDH",
+      "B09FZT5BYV",
+      "B09XWTHD98",
+      "B0C6DWCBQG",
+      "B0CCF3XQ57",
+      "B0CFQJJXZK"
     ],
-    "ground_truth_size": 2,
+    "ground_truth_size": 10,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10506,7 +10572,7 @@
     "complexity": "simple",
     "query_type": "typo_tolerance",
     "description": "Search for brand misspelled as 'Acutire' (correct spelling: 'Accutire')",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand ILIKE '%Acutire%';  -- expected to return 0 rows, exact match fails",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand ILIKE '%Acutire%';  -- expected to return 0 rows, exact match fails",
     "vector_query_text": "products by Acutire",
     "ground_truth_asins": [
       "B00080QHMM"
@@ -10520,7 +10586,7 @@
     "complexity": "simple",
     "query_type": "typo_tolerance",
     "description": "Search for brand misspelled as 'Corsiar' (correct spelling: 'Corsair')",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand ILIKE '%Corsiar%';  -- expected to return 0 rows, exact match fails",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand ILIKE '%Corsiar%';  -- expected to return 0 rows, exact match fails",
     "vector_query_text": "products by Corsiar",
     "ground_truth_asins": [
       "B00MFD3KZC"
@@ -10534,7 +10600,7 @@
     "complexity": "simple",
     "query_type": "typo_tolerance",
     "description": "Search for brand misspelled as 'Spery' (correct spelling: 'Sperry')",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand ILIKE '%Spery%';  -- expected to return 0 rows, exact match fails",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand ILIKE '%Spery%';  -- expected to return 0 rows, exact match fails",
     "vector_query_text": "products by Spery",
     "ground_truth_asins": [
       "B093LSW6GT"
@@ -10548,7 +10614,7 @@
     "complexity": "simple",
     "query_type": "typo_tolerance",
     "description": "Search for brand misspelled as 'KASOT' (correct spelling: 'KASOTT')",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand ILIKE '%KASOT%';  -- expected to return 0 rows, exact match fails",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand ILIKE '%KASOT%';  -- expected to return 0 rows, exact match fails",
     "vector_query_text": "products by KASOT",
     "ground_truth_asins": [
       "B0BGSF52LR"
@@ -10562,7 +10628,7 @@
     "complexity": "simple",
     "query_type": "typo_tolerance",
     "description": "Search for category misspelled as 'Electronis' (correct: 'Electronics')",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories ILIKE '%Electronis%';  -- expected to return 0 rows",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories ILIKE '%Electronis%';  -- expected to return 0 rows",
     "vector_query_text": "Electronis products",
     "ground_truth_asins": [
       "B000FAH6I4",
@@ -10642,7 +10708,7 @@
     "complexity": "simple",
     "query_type": "typo_tolerance",
     "description": "Search for category misspelled as 'Automtive' (correct: 'Automotive')",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories ILIKE '%Automtive%';  -- expected to return 0 rows",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories ILIKE '%Automtive%';  -- expected to return 0 rows",
     "vector_query_text": "Automtive products",
     "ground_truth_asins": [
       "B00080QHMM",
@@ -10702,7 +10768,7 @@
     "complexity": "simple",
     "query_type": "typo_tolerance",
     "description": "Search for category misspelled as 'Beuaty' (correct: 'Beauty')",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories ILIKE '%Beuaty%';  -- expected to return 0 rows",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories ILIKE '%Beuaty%';  -- expected to return 0 rows",
     "vector_query_text": "Beuaty products",
     "ground_truth_asins": [
       "B006L6A06Q",
@@ -10746,7 +10812,7 @@
     "complexity": "moderate",
     "query_type": "negation_plus_range",
     "description": "Find products under $50 that are NOT in Electronics",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price < 50 AND categories NOT LIKE 'Electronics%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price < 50 AND categories NOT LIKE 'Electronics%';",
     "vector_query_text": "products under $50, excluding electronics",
     "ground_truth_asins": [
       "1631097156",
@@ -11218,7 +11284,7 @@
     "complexity": "moderate",
     "query_type": "negated_IN_list",
     "description": "Find products whose brand is NOT in ('Twinsluxes','Accutire')",
-    "sql_relational": "SELECT * FROM amzprod WHERE brand NOT IN ('Twinsluxes','Accutire') OR brand IS NULL;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE brand NOT IN ('Twinsluxes','Accutire') OR brand IS NULL;",
     "vector_query_text": "products excluding those two brands",
     "ground_truth_asins": [
       "1631097156",
@@ -11972,7 +12038,7 @@
     "complexity": "moderate",
     "query_type": "OR_disjoint_conditions",
     "description": "Find products with rating < 4.0 OR final_price > $500 (low-rated OR very expensive)",
-    "sql_relational": "SELECT * FROM amzprod WHERE rating < 4.0 OR final_price > 500;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE rating < 4.0 OR final_price > 500;",
     "vector_query_text": "low-rated or very expensive products",
     "ground_truth_asins": [
       "B000BZG75Q",
@@ -12060,7 +12126,7 @@
     "complexity": "complex",
     "query_type": "nested_boolean",
     "description": "Find Beauty products that are NOT cheap (NOT price < $20)",
-    "sql_relational": "SELECT * FROM amzprod WHERE categories LIKE 'Beauty%' AND NOT (final_price < 20);",
+    "sql_relational": "SELECT asin FROM amzprod WHERE categories LIKE 'Beauty%' AND NOT (final_price < 20);",
     "vector_query_text": "beauty products that are not inexpensive",
     "ground_truth_asins": [
       "B006L6A06Q",
@@ -12104,7 +12170,7 @@
     "complexity": "complex",
     "query_type": "nested_boolean",
     "description": "Find (Electronics OR Automotive) products with rating >= 4.3",
-    "sql_relational": "SELECT * FROM amzprod WHERE (categories LIKE 'Electronics%' OR categories LIKE 'Automotive%') AND rating >= 4.3;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE (categories LIKE 'Electronics%' OR categories LIKE 'Automotive%') AND rating >= 4.3;",
     "vector_query_text": "well-rated electronics or automotive products",
     "ground_truth_asins": [
       "B00080QHMM",
@@ -12191,7 +12257,7 @@
     "complexity": "complex",
     "query_type": "null_handling",
     "description": "Find products with no discount recorded (NULL) or 0% discount",
-    "sql_relational": "SELECT * FROM amzprod WHERE discount IS NULL OR discount = 0;",
+    "sql_relational": "SELECT asin FROM amzprod WHERE discount IS NULL OR discount = 0;",
     "vector_query_text": "products with no discount",
     "ground_truth_asins": [
       "1631097156",
@@ -12362,7 +12428,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $100 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 100 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 100 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $100, excluding clothing",
     "ground_truth_asins": [
       "B000FAH6I4",
@@ -12510,7 +12576,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $150 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 150 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 150 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $150, excluding clothing",
     "ground_truth_asins": [
       "B000FAH6I4",
@@ -12609,7 +12675,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $200 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 200 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 200 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $200, excluding clothing",
     "ground_truth_asins": [
       "B000FAH6I4",
@@ -12677,7 +12743,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $250 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 250 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 250 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $250, excluding clothing",
     "ground_truth_asins": [
       "B000JKKNSK",
@@ -12738,7 +12804,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $300 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 300 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 300 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $300, excluding clothing",
     "ground_truth_asins": [
       "B004J58WI4",
@@ -12787,7 +12853,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $350 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 350 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 350 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $350, excluding clothing",
     "ground_truth_asins": [
       "B004J58WI4",
@@ -12827,7 +12893,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $400 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 400 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 400 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $400, excluding clothing",
     "ground_truth_asins": [
       "B004J58WI4",
@@ -12858,7 +12924,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $450 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 450 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 450 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $450, excluding clothing",
     "ground_truth_asins": [
       "B004J58WI4",
@@ -12888,7 +12954,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $500 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 500 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 500 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $500, excluding clothing",
     "ground_truth_asins": [
       "B0077A7LCQ",
@@ -12915,7 +12981,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $550 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 550 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 550 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $550, excluding clothing",
     "ground_truth_asins": [
       "B0077A7LCQ",
@@ -12940,7 +13006,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $600 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 600 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 600 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $600, excluding clothing",
     "ground_truth_asins": [
       "B0077A7LCQ",
@@ -12960,7 +13026,7 @@
     "complexity": "complex",
     "query_type": "negation_plus_range",
     "description": "Find products over $650 that are NOT Clothing",
-    "sql_relational": "SELECT * FROM amzprod WHERE final_price > 650 AND categories NOT LIKE 'Clothing%';",
+    "sql_relational": "SELECT asin FROM amzprod WHERE final_price > 650 AND categories NOT LIKE 'Clothing%';",
     "vector_query_text": "products over $650, excluding clothing",
     "ground_truth_asins": [
       "B0077A7LCQ",
