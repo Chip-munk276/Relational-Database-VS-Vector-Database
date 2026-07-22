@@ -1,14 +1,11 @@
 import pandas as pd
 from db_connect import get_db_connection
 from sentence_transformers import SentenceTransformer
-from pgvector.psycopg2 import register_vector
 
 model = SentenceTransformer("jinaai/jina-embeddings-v2-base-en", trust_remote_code=True)
 model.max_seq_length = 2048
 
 conn = get_db_connection()
-
-register_vector(conn)
 
 cursor = conn.cursor()
 
