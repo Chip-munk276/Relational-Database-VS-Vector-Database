@@ -1,6 +1,7 @@
 import os
 import psycopg2
 from dotenv import load_dotenv
+from pgvector.psycopg2 import register_vector
 
 load_dotenv()
 
@@ -13,6 +14,8 @@ def get_db_connection():
             user=os.getenv("DB_USER"),
             password=os.getenv("DB_PASSWORD")
         )
+        connection.autocommit = True
+        register_vector(connection)
         return connection
     except Exception as error:
         print(f"Error connecting to the database: {error}")

@@ -1,0 +1,6 @@
+category,n_queries,avg_rel_f1,avg_vec_f1,avg_rel_latency_ms,avg_rel_median_latency_ms,avg_vec_emb_latency_ms,avg_vec_latency_ms,avg_vec_median_latency_ms
+Point Queries,25,1.0,1.0,0.266,0.253,0.0,0.235,0.223
+Exact Match Queries,25,0.9908,0.5294,0.494,0.474,43.428,6.032,5.841
+Range Queries,25,1.0,0.2521,0.543,0.519,38.839,6.87,6.61
+Semantic Queries,25,0.2124,0.3211,89.222,89.828,39.379,8.557,8.445
+Fuzzy & Boolean Queries,25,0.7549,0.1683,0.823,0.803,34.351,6.568,6.237
