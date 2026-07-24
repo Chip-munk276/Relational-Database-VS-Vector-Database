@@ -10117,7 +10117,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Waterproof solar-powered outdoor lights\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Waterproof%' OR description ILIKE '%Waterproof%' OR features ILIKE '%Waterproof%') OR (title ILIKE '%outdoor%' OR description ILIKE '%outdoor%' OR features ILIKE '%outdoor%') OR (title ILIKE '%solar light%' OR description ILIKE '%solar light%' OR features ILIKE '%solar light%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Waterproof%' OR description ILIKE '%Waterproof%' OR features ILIKE '%Waterproof%') AND (title ILIKE '%outdoor%' OR description ILIKE '%outdoor%' OR features ILIKE '%outdoor%') AND (title ILIKE '%solar light%' OR description ILIKE '%solar light%' OR features ILIKE '%solar light%');",
     "vector_query_text": "Waterproof solar-powered outdoor lights",
     "ground_truth_asins": [
       "B07V5LK5J3",
@@ -10132,15 +10132,16 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Wireless Bluetooth headphones\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Wireless%' OR description ILIKE '%Wireless%' OR features ILIKE '%Wireless%') OR (title ILIKE '%Bluetooth headphones%' OR description ILIKE '%Bluetooth headphones%' OR features ILIKE '%Bluetooth headphones%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Wireless%' OR description ILIKE '%Wireless%' OR features ILIKE '%Wireless%') AND (title ILIKE '%Bluetooth headphones%' OR description ILIKE '%Bluetooth headphones%' OR features ILIKE '%Bluetooth headphones%');",
     "vector_query_text": "Wireless Bluetooth headphones",
     "ground_truth_asins": [
+      "B08BKY3KVL",
       "B0BK8QY1JB",
       "B0C1GZ3Z4R",
       "B0C6JMP9LH",
       "B0CHYFK238"
     ],
-    "ground_truth_size": 4,
+    "ground_truth_size": 5,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10178,7 +10179,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Espresso machine cleaning tablets\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Espresso machine%' OR description ILIKE '%Espresso machine%' OR features ILIKE '%Espresso machine%') OR (title ILIKE '%cleaning tablets%' OR description ILIKE '%cleaning tablets%' OR features ILIKE '%cleaning tablets%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Espresso machine cleaning tablets%' OR description ILIKE '%Espresso machine cleaning tablets%' OR features ILIKE '%Espresso machine cleaning tablets%');",
     "vector_query_text": "Espresso machine cleaning tablets",
     "ground_truth_asins": [
       "B00NI4VHL6"
@@ -10192,7 +10193,7 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Garden trellis for climbing plants\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Garden trellis%' OR description ILIKE '%Garden trellis%' OR features ILIKE '%Garden trellis%') OR (title ILIKE '%climbing plants%' OR description ILIKE '%climbing plants%' OR features ILIKE '%climbing plants%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Garden trellis for climbing plants%' OR description ILIKE '%Garden trellis for climbing plants%' OR features ILIKE '%Garden trellis for climbing plants%');",
     "vector_query_text": "Garden trellis for climbing plants",
     "ground_truth_asins": [
       "B0BTH8F4CV"
@@ -10206,13 +10207,16 @@
     "complexity": "simple",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Dimmable LED light bulbs\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Dimmable%' OR description ILIKE '%Dimmable%' OR features ILIKE '%Dimmable%') OR (title ILIKE '%LED light bulbs%' OR description ILIKE '%LED light bulbs%' OR features ILIKE '%LED light bulbs%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%LED light bulbs%' OR description ILIKE '%LED light bulbs%' OR features ILIKE '%LED light bulbs%');",
     "vector_query_text": "Dimmable LED light bulbs",
     "ground_truth_asins": [
       "B08QSHFGXX",
-      "B0BBFYRJCD"
+      "B0BBFYRJCD",
+      "B0BJFP55ZG",
+      "B0C17SKJ77",
+      "B0CDGGC57K"
     ],
-    "ground_truth_size": 2,
+    "ground_truth_size": 5,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10241,9 +10245,10 @@
       "B07TRQ9JSH",
       "B08BKY3KVL",
       "B09Q2R6FSP",
-      "B0B1QQYMT2"
+      "B0B1QQYMT2",
+      "B0C1GZ3Z4R"
     ],
-    "ground_truth_size": 4,
+    "ground_truth_size": 5,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10266,15 +10271,17 @@
     "category": "Semantic Queries",
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
-    "description": "Natural-language product search: \"Lightweight anti-aging face serum with Vitamin C for sensitive skin\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%serum with Vitamin C%' OR description ILIKE '%serum with Vitamin C%' OR features ILIKE '%serum with Vitamin C%') OR (title ILIKE '%anti-aging%' OR description ILIKE '%anti-aging%' OR features ILIKE '%anti-aging%');",
-    "vector_query_text": "Lightweight anti-aging face serum with Vitamin C for sensitive skin",
+    "description": "Natural-language product search: \"Lightweight anti-aging face serum for sensitive skin\"",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%sensitive skin%' OR description ILIKE '%sensitive skin%' OR features ILIKE '%sensitive skin%') OR (title ILIKE '%anti-aging%' OR description ILIKE '%anti-aging%' OR features ILIKE '%anti-aging%');",
+    "vector_query_text": "Lightweight anti-aging face serum for sensitive skin",
     "ground_truth_asins": [
       "B00K3TVJMQ",
+      "B06XX6DS3P",
+      "B0B3X64DV2",
       "B0BN3WQB92",
       "B0BT7B7P5T"
     ],
-    "ground_truth_size": 3,
+    "ground_truth_size": 5,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10298,7 +10305,7 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Compact under-desk treadmill suitable for a small home office\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%treadmill%' OR description ILIKE '%treadmill%' OR features ILIKE '%treadmill%') OR (title ILIKE '%small home office%' OR description ILIKE '%small home office%' OR features ILIKE '%small home office%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Compact under-desk treadmill%' OR description ILIKE '%Compact under-desk treadmill%' OR features ILIKE '%Compact under-desk treadmill%') AND (title ILIKE '%small home office%' OR description ILIKE '%small home office%' OR features ILIKE '%small home office%');",
     "vector_query_text": "Compact under-desk treadmill suitable for a small home office",
     "ground_truth_asins": [
       "B0CW5RQM3R"
@@ -10312,7 +10319,7 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Comfortable reflective dog harness for safe evening walks and daily outdoor exercise\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Comfortable%' OR description ILIKE '%Comfortable%' OR features ILIKE '%Comfortable%') OR (title ILIKE '%dog harness%' OR description ILIKE '%dog harness%' OR features ILIKE '%dog harness%') OR (title ILIKE '%walks and daily outdoor exercise%' OR description ILIKE '%walks and daily outdoor exercise%' OR features ILIKE '%walks and daily outdoor exercise%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%dog harness%' OR description ILIKE '%dog harness%' OR features ILIKE '%dog harness%') OR (title ILIKE '%walks and daily outdoor exercise%' OR description ILIKE '%walks and daily outdoor exercise%' OR features ILIKE '%walks and daily outdoor exercise%');",
     "vector_query_text": "Comfortable reflective dog harness for safe evening walks and daily outdoor exercise",
     "ground_truth_asins": [
       "B06XFLHM81",
@@ -10347,15 +10354,16 @@
     "complexity": "moderate",
     "query_type": "meaning_based_retrieval",
     "description": "Natural-language product search: \"Natural hair-care products that reduce hair fall and boost growth\"",
-    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%hair growth%' OR description ILIKE '%hair growth%' OR features ILIKE '%hair growth%') AND (title ILIKE '%hair fall%' OR description ILIKE '%hair fall%' OR features ILIKE '%hair fall%') AND (title ILIKE '%hair oil%' OR description ILIKE '%hair oil%' OR features ILIKE '%hair oil%');",
+    "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%hair growth%' OR description ILIKE '%hair growth%' OR features ILIKE '%hair growth%') AND (title ILIKE '%hair fall%' OR description ILIKE '%hair fall%' OR features ILIKE '%hair fall%') AND (title ILIKE '%hair-care%' OR description ILIKE '%hair-care%' OR features ILIKE '%hair-care%');",
     "vector_query_text": "Natural hair-care products that reduce hair fall and boost growth",
     "ground_truth_asins": [
       "B004J58WI4",
       "B078Q55M95",
       "B08MM9WKGV",
+      "B0B4KC8HJG",
       "B0CNZ6ZV14"
     ],
-    "ground_truth_size": 4,
+    "ground_truth_size": 5,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10388,6 +10396,7 @@
       "B001UO05YG",
       "B003C5RKE4",
       "B009S97AUW",
+      "B00I28F9UI",
       "B00NPA2WEY",
       "B00WEVLGEW",
       "B01EBLY81U",
@@ -10399,7 +10408,9 @@
       "B082H8NVZF",
       "B083S6S7VG",
       "B087WV6FXB",
+      "B08BJHMY33",
       "B08HHJSNM9",
+      "B091BXT9C6",
       "B094TJ5FBF",
       "B094V8KXQV",
       "B099H8N6MN",
@@ -10409,10 +10420,11 @@
       "B0C28SPGJM",
       "B0C3GRM19Y",
       "B0C73CBMKT",
+      "B0C9M435B5",
       "B0CBLGHG1F",
       "B0CN8RQYDG"
     ],
-    "ground_truth_size": 29,
+    "ground_truth_size": 33,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10428,6 +10440,7 @@
       "B015G94Q54",
       "B018KV9N4O",
       "B01D1S4KD0",
+      "B01K119TPY",
       "B076MFM8LX",
       "B07MQ3C8G3",
       "B07V5LK5J3",
@@ -10437,7 +10450,7 @@
       "B0C3GRM19Y",
       "B0CHP3XNVD"
     ],
-    "ground_truth_size": 12,
+    "ground_truth_size": 13,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10456,6 +10469,7 @@
       "B088CTW44F",
       "B089K5PVBF",
       "B08SBVRYVH",
+      "B09191FSKN",
       "B094RHL4CT",
       "B099ZK3ZQ6",
       "B09K3NFSCF",
@@ -10465,7 +10479,7 @@
       "B0BZRQPJ4B",
       "B0C6JMP9LH"
     ],
-    "ground_truth_size": 15,
+    "ground_truth_size": 16,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10479,9 +10493,11 @@
     "ground_truth_asins": [
       "B00NPA2WEY",
       "B08D3LQ3TZ",
-      "B08XMPKJ1L"
+      "B08XMPKJ1L",
+      "B0B3X64DV2",
+      "B0BT7B7P5T"
     ],
-    "ground_truth_size": 3,
+    "ground_truth_size": 5,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10494,10 +10510,11 @@
     "vector_query_text": "Products that balance safety and comfort for owners of active, high-energy dogs",
     "ground_truth_asins": [
       "B06XFLHM81",
+      "B095W5XWXV",
       "B09GF8GBF6",
       "B0B3WVR4VQ"
     ],
-    "ground_truth_size": 3,
+    "ground_truth_size": 4,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10532,6 +10549,8 @@
       "B0746HHRQF",
       "B0784SSRZS",
       "B07NLKLFNB",
+      "B08BJHMY33",
+      "B08JHHG53C",
       "B08R6LF7PM",
       "B091BXT9C6",
       "B095C8Q1X6",
@@ -10540,7 +10559,7 @@
       "B0BL6RM9WX",
       "CIYAGPOOU"
     ],
-    "ground_truth_size": 13,
+    "ground_truth_size": 15,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
@@ -10548,22 +10567,32 @@
     "category": "Semantic Queries",
     "complexity": "complex",
     "query_type": "meaning_based_retrieval",
-    "description": "Natural-language product search: \"Eco-friendly, sustainable home-improvement products made with recycled materials\"",
+    "description": "Natural-language product search: \"Eco-friendly, sustainable products made with recycled materials\"",
     "sql_relational": "-- keyword-proxy relational equivalent (full-text/ILIKE search):\nSELECT asin FROM amzprod WHERE (title ILIKE '%Eco-friendly%' OR description ILIKE '%Eco-friendly%' OR features ILIKE '%Eco-friendly%') OR (title ILIKE '%sustainable%' OR description ILIKE '%sustainable%' OR features ILIKE '%sustainable%') OR (title ILIKE '%recycled materials%' OR description ILIKE '%recycled materials%' OR features ILIKE '%recycled materials%');",
-    "vector_query_text": "Eco-friendly, sustainable home-improvement products made with recycled materials",
+    "vector_query_text": "Eco-friendly, sustainable products made with recycled materials",
     "ground_truth_asins": [
+      "B001UO05YG",
+      "B0036DDT5G",
+      "B004E3K40K",
       "B00Q2YGNOU",
       "B079YW5RT8",
+      "B07ZGGNGPY",
+      "B088SL9M27",
+      "B08NW4N1R1",
       "B08PK7W23K",
       "B08SRGG4XG",
+      "B092K8L6CL",
+      "B094C1J77Y",
       "B095PGKMDH",
       "B09FZT5BYV",
+      "B09Q4QN3SZ",
       "B09XWTHD98",
       "B0C6DWCBQG",
       "B0CCF3XQ57",
-      "B0CFQJJXZK"
+      "B0CFQJJXZK",
+      "B0CQPP5ZP2"
     ],
-    "ground_truth_size": 10,
+    "ground_truth_size": 20,
     "ground_truth_method": "human_judged_semantic_relevance"
   },
   {
