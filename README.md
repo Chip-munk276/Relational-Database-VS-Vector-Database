@@ -157,9 +157,9 @@ $$\text{Jaccard Index} = \frac{|RET \cap GT|}{|RET \cup GT|}$$
 
 | Test Case # | Query Category | Target Verification Objective | Ground Truth Basis | Expected Paradigm Advantage |
 | :--- | :--- | :--- | :--- | :--- |
-| **TC-1** | **Point Queries** | Fetch product details using exact `asin` primary key. | Exact single record | Equal performance (Index Lookup) |
+| **TC-1** | **Point Queries** | Fetch product details using exact `asin` primary key. | Exact single record | Equal performance (ASIN Lookup) |
 | **TC-2** | **Exact Match** | Filter products by exact brand name, seller, and category. | Exact match SQL set | **Relational DB** (Strict set accuracy) |
-| **TC-3** | **Range Queries** | Retrieve products within price bounds (`final_price`) & rating filters. | Numeric interval bounds | **Relational DB** (B-Tree index efficiency) |
+| **TC-3** | **Range Queries** | Retrieve products within price bounds (`final_price`) & rating filters. | Numeric interval bounds | **Relational DB** |
 | **TC-4** | **Semantic Queries**| Search by natural language intent & conceptual similarity. | Topically relevant items | **Vector DB** (High semantic recall) |
 | **TC-5** | **Fuzzy & Boolean**| Complex SQL string matching (`ILIKE`, wildcards, AND/OR logic). | Deterministic substring matches | **Relational DB** (Literal pattern matching) |
 
