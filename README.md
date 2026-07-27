@@ -8,25 +8,6 @@ Our evaluation measures **Retrieval Accuracy (Precision, Recall, F1-Score, Jacca
 
 ---
 
-## 1. Introduction
-
-### 1.1 Context & Background
-For decades, Relational Database Management Systems (RDBMS) powered by structured SQL queries and B-Tree/Hash indexing have served as the backbone of data persistence and retrieval. RDBMS models excel at enforcing ACID properties, strict schema validation, deterministic filtering, and precise relational joins. However, the rise of unstructured data (text, images, multi-modal content) and Generative AI applications has highlighted the limitations of traditional keyword-based matching (such as SQL `LIKE` / `ILIKE` operators or inverted text indexes). Keyword search struggles with synonymy, polysemy, typos, and semantic intent.
-
-Vector Databases and vector search extensions (such as PostgreSQL's `pgvector`) represent a paradigm shift. Unstructured text is transformed via deep neural encoders (e.g., Transformer models) into dense multi-dimensional vector embeddings, mapping semantic relationships into continuous geometric vector spaces. Nearest neighbor search (using cosine distance, Euclidean distance, or inner product) allows systems to find conceptually similar items regardless of exact keyword matches.
-
-### 1.2 Aim & Project Objectives
-* **Aim:** To compare the performance, retrieval accuracy, and storage efficiency of a Vector Database (`pgvector`) and a Traditional Relational Database (`PostgreSQL`) using an identical dataset and query benchmark bank.
-* **Objective:** To systematically analyze and compare Vector Databases and Relational Databases across multiple workload parameters (Point, Exact Match, Range, Semantic, Fuzzy/Boolean) to establish empirical performance profiles.
-* **Core Requirement:** To avoid simplistic conclusions (such as "Vector DB is better") and instead provide an authoritative, workload-driven answer to: **"Which database architecture is better for which specific type of problem?"**
-
-### 1.3 Scope & Project Overview
-The benchmark environment comprises a PostgreSQL 17 database containing two primary target tables:
-1. `Amzprod`: A fully structured relational schema containing product metadata (ASIN, title, brand, price, category, rating, reviews, availability, etc.).
-2. `Amzprodvec`: A vector-enabled schema containing text representations and 768-dimensional dense vector embeddings generated using the `jinaai/jina-embeddings-v2-base-en` sentence-transformer model.
-
----
-
 ## 2. Requirements Specification
 
 ### 2.1 Hardware Specification
@@ -55,6 +36,44 @@ The benchmark dataset is derived from an Amazon e-commerce product catalog (`ama
 * `availability`, `currency`, `weight_unit` (Categorical attributes)
 * `images_count`, `video_count` (Integer counters)
 * `date_first_available` (Temporal attribute)
+
+### Project Structure
+
+```text
+DB Research/
+├── dataset/
+│    ├── amazon-products.csv                 # Raw dataset
+│    ├── amazon-products-clean.csv           # Cleaned dataset
+│    └── amzProdClean.py                     # Python script used to clean dataset
+├── queries_bank/
+│    ├── generate_queries                    # Python script to generate queries
+│    └── queries_bank.json                   # queries in json file
+├── result/
+│    ├── graphs/                             
+│    │   ├── Rel_vs_Vec_avg_f1_score.png                    
+│    │   └── Rel_vs_Vec_avg_latency.png                  
+│    ├── create_graphs.py                    # Create graphs
+│    ├── results_detailed.csv
+│    └── results_summary.csv
+├── db_connect.py                            # PostgreSQL connection utility
+├── embeddings.py                            # Generates embeddings and stores them in pgvector
+├── run_comparison.py                        # Runs benchmark experiments
+├── requirements.txt                         # Python dependencies
+└── README.md
+```
+
+### Installation
+
+```bash
+git clone https://github.com/Chip-munk276/Relational-Database-VS-Vector-Database.git
+cd DB Research
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# Linux/macOS
+source .venv/bin/activate
+pip install -r requirements.txt
+```
 
 ### 3.2 Database Schemas
 
@@ -196,18 +215,6 @@ The table below summarizes average performance across all 125 benchmark queries 
 
 ---
 
-### 6.3 Visual Performance Graphs
-
-#### 1. Retrieval Accuracy (Average F1-Score Comparison)
-![Relational vs Vector F1-Score](Rel_vs_Vec_avg_f1_score.png)
-*Figure 1: Comparison of retrieval accuracy (F1-score) across 5 query categories.*
-
-#### 2. Query Latency Performance (Log Scale Comparison)
-![Relational vs Vector Latency](Rel_vs_Vec_avg_latency.png)
-*Figure 2: Comparison of database execution latency (ms) across query categories.*
-
----
-
 ### 6.4 Key Analytical Observations
 
 1. **Point Queries:** Both systems achieve perfect retrieval accuracy (F1: 1.0) and sub-millisecond responses (~0.23 - 0.26 ms). When querying by primary key, vector overhead is bypassed.
@@ -222,28 +229,6 @@ The table below summarizes average performance across all 125 benchmark queries 
 
 > [!IMPORTANT]  
 > **Core Takeaway:** There is no single "best" database. Vector Databases and Relational Databases solve fundamentally different computational problems. 
-
-### 7.1 Which Database is Better for Which Type of Problem?
-
-#### Choose a Traditional Relational Database (RDBMS) when your application requires:
-* **Deterministic & Exact Filtering:** E-commerce catalog filtering by exact price ranges, stock status, exact brand names, or temporal dates.
-* **Transactional Integrity (ACID):** Financial transactions, order processing, inventory updates, user authentication.
-* **Low Latency & Low Compute Overhead:** Rapid sub-millisecond responses without requiring GPU/CPU-heavy neural embedding inference.
-* **Storage Efficiency:** Keeping storage footprints minimal without high-dimensional vector overhead.
-
-#### Choose a Vector Database (`pgvector` / Dedicated Vector DB) when your application requires:
-* **Unstructured & Conceptual Search:** Natural language search, recommendation systems, image/audio retrieval, semantic similarity.
-* **Handling Synonymy & Typos:** Users searching for concepts rather than exact stored keywords (e.g., *"comfortable running shoes for flat feet"* matching *NMD Sneakers*).
-* **RAG & Generative AI Pipelines:** Retrieving relevant contextual snippets for Large Language Model (LLM) context windows.
-* **Fast Similarity Search over Large Text Fields:** Avoids costly SQL full-table string scans (`ILIKE '%...%'`).
-
-#### Recommended Industry Architecture: Hybrid Search (RDBMS + Vector Search)
-Modern production enterprise platforms (such as Shopify, Amazon, or Spotify) adopt a **Hybrid Search Architecture**:
-1. **Vector Search** retrieves top semantic candidates based on conceptual similarity.
-2. **Relational B-Tree Filtering** enforces hard business metadata constraints (price, location, availability).
-3. **Hybrid Reranking (e.g., Reciprocal Rank Fusion - RRF)** combines vector similarity scores with relational metadata ranks.
-
----
 
 ### 7.2 Summary Workload Decision Matrix
 
