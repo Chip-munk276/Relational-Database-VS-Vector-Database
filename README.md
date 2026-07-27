@@ -1,7 +1,7 @@
 # Beyond Keywords vs. Vectors: An Empirical Benchmark & Workload-Driven Trade-off Analysis of Relational vs. Vector Databases
 
 
-## Abstract
+## 1. Abstract
 Modern search architectures face a fundamental decision: relying on traditional Relational Database Management Systems (RDBMS) utilizing strict SQL filtering and B-Tree indexing, or adopting Vector Databases utilizing high-dimensional embeddings and approximate nearest neighbor (ANN) distance metrics. This project conducts an empirical comparison between a Relational Database schema (`Amzprod`) and a Vector Database schema (`Amzprodvec`) backed by PostgreSQL with the `pgvector` extension. Using a cleaned dataset of Amazon e-commerce products, we evaluated both paradigms across a benchmark bank of 125 queries categorized into 5 distinct workload types: **Point Queries**, **Exact Match Queries**, **Range Queries**, **Semantic Queries**, and **Fuzzy & Boolean Queries**. 
 
 Our evaluation measures **Retrieval Accuracy (Precision, Recall, F1-Score, Jaccard Index)**, **Query Execution Latency (Database Latency and Vector Embedding Generation Latency)**, and **Storage Footprint Efficiency**. The experimental findings demonstrate that relational databases excel in exact key lookups (F1: 1.0, Latency: ~0.27ms) and numerical range filtering (F1: 1.0, Latency: ~0.54ms), whereas vector databases significantly outperform relational text matching in open-ended semantic search (Vector DB F1: 0.3211 vs Relational F1: 0.2124; Vector DB Latency: 8.56ms vs Relational Full-Scan Latency: 89.22ms). Rather than concluding that one database paradigm is superior overall, this report delivers a workload-driven decision matrix outlining which database architecture is optimal for specific application requirements.
@@ -37,7 +37,7 @@ The benchmark dataset is derived from an Amazon e-commerce product catalog (`ama
 * `images_count`, `video_count` (Integer counters)
 * `date_first_available` (Temporal attribute)
 
-### Project Structure
+### 3.2 Project Structure
 
 ```text
 DB Research/
@@ -62,7 +62,7 @@ DB Research/
 └── README.md
 ```
 
-### Installation
+### 3.3 Installation
 
 ```bash
 git clone https://github.com/Chip-munk276/Relational-Database-VS-Vector-Database.git
@@ -75,7 +75,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3.2 Database Schemas
+### 3.4 Database Schemas
 
 #### Relational Schema (`Amzprod`)
 ```sql
@@ -113,7 +113,7 @@ CREATE TABLE Amzprodvec (
 );
 ```
 
-### 3.3 ER Diagram & Schema Mapping
+### 3.5 ER Diagram & Schema Mapping
 The data flow and relational-to-vector transformation mapping is illustrated below:
 
 ```mermaid
@@ -215,7 +215,7 @@ The table below summarizes average performance across all 125 benchmark queries 
 
 ---
 
-### 6.4 Key Analytical Observations
+### 6.3 Key Analytical Observations
 
 1. **Point Queries:** Both systems achieve perfect retrieval accuracy (F1: 1.0) and sub-millisecond responses (~0.23 - 0.26 ms). When querying by primary key, vector overhead is bypassed.
 2. **Exact Match & Range Queries:** Relational SQL achieves near-perfect F1 scores (0.99 - 1.00) with sub-millisecond execution (0.49 - 0.54 ms). Vector search performs poorly on strict numeric ranges (F1: 0.2521) because vector distance cannot naturally enforce strict scalar bounds (e.g. `price < 50`) without pre/post-filtering.
@@ -230,7 +230,7 @@ The table below summarizes average performance across all 125 benchmark queries 
 > [!IMPORTANT]  
 > **Core Takeaway:** There is no single "best" database. Vector Databases and Relational Databases solve fundamentally different computational problems. 
 
-### 7.2 Summary Workload Decision Matrix
+### Summary Workload Decision Matrix
 
 | Application Use Case / Query Pattern | Optimal Database Choice | Primary Architectural Reason |
 | :--- | :--- | :--- |
